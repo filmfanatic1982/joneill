@@ -1,0 +1,1 @@
+# The Ωmega Prophecy — Vite + React + Tailwind Site\n\nQuick start:\n```bash\nnpm install\nnpm run dev\n```\nBuild & preview:\n```bash\nnpm run build\nnpm run preview\n```\nDeploy to Netlify: publish `dist`, command `npm run build`.\nDeploy to Vercel: framework Vite, output `dist`.\nEdit links in `src/App.jsx` (CONFIG block).\nAssets in `/public/assets`.\n
